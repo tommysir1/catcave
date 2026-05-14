@@ -30,3 +30,9 @@ http://localhost:4173
 - `app.js` - data, routing, rendering, search, and theme toggle
 - `server.js` - tiny local server with route fallback
 - `assets/catcave-hero.png` - generated CatCave hero image
+
+## Deploy
+
+This project can be deployed as a static site on Vercel.
+
+The `vercel.json` file keeps client-side routes such as `/submit`, `/type/shy`, and `/cat/panda` working after refresh.

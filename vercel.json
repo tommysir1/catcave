@@ -1,0 +1,17 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/type/:path*",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cat/:path*",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/submit",
+      "destination": "/index.html"
+    }
+  ]
+}
