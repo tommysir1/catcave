@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CatCave - Cat Discovery</title>
+    <meta
+      name="description"
+      content="CatCave is a cozy discovery platform for cat personalities, favorites, habits, toys, foods, and profiles."
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/" data-link aria-label="CatCave home">
+        <span class="brand-mark">C</span>
+        <span>CatCave</span>
+      </a>
+      <nav class="top-nav" aria-label="Primary">
+        <a href="/" data-link>Discover</a>
+        <a href="/type/playful" data-link>Personalities</a>
+        <a href="/type/picky-eater" data-link>Favorites</a>
+        <a href="/submit" data-link>Add My Cat</a>
+      </nav>
+      <button class="icon-button" id="themeToggle" type="button" aria-label="Toggle warm evening mode">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 3a7 7 0 1 0 7 7 5.5 5.5 0 0 1-7-7Z" />
+        </svg>
+      </button>
+    </header>
+
+    <main id="app" aria-live="polite"></main>
+
+    <template id="tagTemplate">
+      <span class="tag"></span>
+    </template>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
